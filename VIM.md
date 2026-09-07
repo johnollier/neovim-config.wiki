@@ -2,7 +2,7 @@
 
 e.g. \:!ls
 
-### What is <leader>?
+### What is \<leader\>?
 
 Neovim's configurable character to precede custom shortcuts. Generally set to [space bar].
 
